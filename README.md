@@ -144,6 +144,8 @@ The practice rests on **three interconnected pillars**:
 * [ParseHub](https://www.parsehub.com/) — Turn dynamic websites into APIs
 * [Diggernaut](https://www.diggernaut.com/) — Turn website content into datasets
 * [Chrome Scraper extension](https://chrome.google.com/webstore/detail/scraper/mbigbapnjcgaffohmbkdlecaccepngjd) — Simple browser scraper
+* [Cotton](https://www.heycotton.app) — Chrome extension that works in your own signed-in Chrome and does tasks on your sites, like collecting data from pages into a sheet, while you still press the buttons that send, post, pay or delete.
+
 
 ### Programming libraries
 
