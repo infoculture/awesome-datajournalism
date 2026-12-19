@@ -124,6 +124,7 @@ The practice rests on **three interconnected pillars**:
 * [IPUMS](https://ipums.org/) — Harmonized census microdata across countries
 * [Pew Research Center — Download datasets](https://www.pewresearch.org/download-datasets/) — Public opinion and social trends
 * [Epstein Exposed](https://epsteinexposed.com) — Searchable database of Jeffrey Epstein DOJ case files (full-text search, network graph, REST API)
+* [Diplomatica Factbook](https://diplomatica.io/) — Cited facts on 261 countries and territories (source, license and period on every figure), current leaders and travel advisories, free JSON API
 
 ---
 
