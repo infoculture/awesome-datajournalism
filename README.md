@@ -124,6 +124,7 @@ The practice rests on **three interconnected pillars**:
 * [IPUMS](https://ipums.org/) — Harmonized census microdata across countries
 * [Pew Research Center — Download datasets](https://www.pewresearch.org/download-datasets/) — Public opinion and social trends
 * [Epstein Exposed](https://epsteinexposed.com) — Searchable database of Jeffrey Epstein DOJ case files (full-text search, network graph, REST API)
+* [US H-1B Visa Sponsors & Salaries (FY2024-FY2026)](https://github.com/goodtoapply/us-h1b-sponsors-2026) — Open CSV dataset of 97,403 US employers combining USCIS petition outcomes and DOL LCA wage filings, with schema and searchable tables at [goodtoapply.com/h1b-dataset](https://goodtoapply.com/h1b-dataset/)
 
 ---
 
