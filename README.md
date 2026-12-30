@@ -164,6 +164,7 @@ The practice rests on **three interconnected pillars**:
 * [CSV Lint](https://csvlint.io/) — Validate CSV against standards
 * [GoodTables](https://goodtables.io/) — Data quality validation, type inference, range checking
 * **Spreadsheet tools:** Microsoft Excel (Power Query, pivot tables), Google Sheets (collaboration, API), LibreOffice Calc, [Trifacta Wrangler](https://www.trifacta.com/products/wrangler/) — Cloud-based transformation suggestions
+* [HowToCSV](https://howtocsv.com/) — Web toolkit for local data cleaning and data preparation
 
 ---
 
@@ -239,6 +240,7 @@ The practice rests on **three interconnected pillars**:
 * [Shorthand](https://shorthand.com/) — Hosted platform for longform and team collaboration
 * [ArcGIS StoryMaps](https://storymaps.arcgis.com/) — Map-centric narratives
 * [The Data Board]([https://thedataboard.ai/) — Semantic CSV-to-narrative discovery
+* [Datastripes](https://howtocsv.com/csv-dashboard-widget/) — JavaScript library for multi-format dataset-to-story 
 
 ### Immersive and 3D
 
